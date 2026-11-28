@@ -1,7 +1,7 @@
 {
   "version": 1,
   "app": "NGrender",
-  "updated_at": "2026-11-28T16:59:40.572365",
+  "updated_at": "2026-11-28T16:59:51.885843",
   "users": [
     {
       "id": "admin_master",
@@ -29,20 +29,6 @@
       "device_id": null,
       "note": "nguyên pc 1",
       "created_at": "2026-11-28T16:41:57.803179",
-      "last_login": ""
-    },
-    {
-      "id": "u_4dcbfe3c25",
-      "username": "khachhang_vip01",
-      "password_hash": "e612eb4b$926c3c25da0990b8dc315c399ad841468f2b4c154e3e92ede932be6bdfaa6c09",
-      "phone": "",
-      "role": "member",
-      "status": "active",
-      "tier": "unlimit",
-      "expires_at": "2027-02-26T16:55:39.060108",
-      "device_id": null,
-      "note": "Anh Tuấn - 0912.345.678 - Khách VIP",
-      "created_at": "2026-11-28T16:55:39.060108",
       "last_login": ""
     }
   ],
