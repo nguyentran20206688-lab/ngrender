@@ -1,7 +1,7 @@
 {
   "version": 1,
   "app": "NGrender",
-  "updated_at": "2026-11-28T16:47:57.738076",
+  "updated_at": "2026-11-28T16:52:04.002673",
   "users": [
     {
       "id": "admin_master",
@@ -25,24 +25,10 @@
       "role": "member",
       "status": "active",
       "tier": "unlimit",
-      "expires_at": "4764-10-24T16:41:57.803179",
+      "expires_at": "2099-12-31T23:59:59",
       "device_id": null,
       "note": "nguyên pc 1",
       "created_at": "2026-11-28T16:41:57.803179",
-      "last_login": ""
-    },
-    {
-      "id": "u_23692825fd",
-      "username": "testuser1",
-      "password_hash": "82e73218$fd1214b05c854927cf15321141136f83ac0d81fefff9babc42c74bc287f667b8",
-      "phone": "",
-      "role": "member",
-      "status": "active",
-      "tier": "unlimit",
-      "expires_at": "2026-12-28T16:44:54.248043",
-      "device_id": null,
-      "note": "test",
-      "created_at": "2026-11-28T16:44:54.248043",
       "last_login": ""
     }
   ],
