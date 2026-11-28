@@ -1,7 +1,7 @@
 {
   "version": 1,
   "app": "NGrender",
-  "updated_at": "2026-11-28T16:59:51.885843",
+  "updated_at": "2026-11-28T20:24:45.551899",
   "users": [
     {
       "id": "admin_master",
@@ -29,6 +29,20 @@
       "device_id": null,
       "note": "nguyên pc 1",
       "created_at": "2026-11-28T16:41:57.803179",
+      "last_login": ""
+    },
+    {
+      "id": "u_9a26c75069",
+      "username": "nguyen2",
+      "password_hash": "f42d55fd$810f6aecc24e0a57f313ff3593b42f29adfa15fcaac40bbb2a53061ef825e4ac",
+      "phone": "",
+      "role": "member",
+      "status": "active",
+      "tier": "unlimit",
+      "expires_at": "2099-12-31T23:59:59",
+      "device_id": null,
+      "note": "",
+      "created_at": "2026-11-28T20:24:45.549899",
       "last_login": ""
     }
   ],
