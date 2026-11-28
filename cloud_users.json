@@ -1,7 +1,7 @@
 {
   "version": 1,
   "app": "NGrender",
-  "updated_at": "2026-11-28T15:23:56.200234",
+  "updated_at": "2026-11-28T15:23:57.793338",
   "users": [
     {
       "id": "admin_master",
@@ -16,20 +16,6 @@
       "note": "Tài khoản Quản trị viên Master",
       "created_at": "2026-11-28T15:16:39.141234",
       "last_login": ""
-    },
-    {
-      "id": "u_6b85323775",
-      "username": "khach_vip1",
-      "password_hash": "3ea5b57c$aecad10c0f17e4417c52a3bd5d221c8f5f6feb7241addfd1740be2d765c4e4fa",
-      "phone": "0901234567",
-      "role": "member",
-      "status": "active",
-      "tier": "unlimit",
-      "expires_at": "2027-01-27T15:22:44.582894",
-      "device_id": null,
-      "note": "Khách hàng VIP test",
-      "created_at": "2026-11-28T15:22:44.582894",
-      "last_login": "2026-11-28T15:22:47.700384"
     }
   ],
   "payment_config": {
