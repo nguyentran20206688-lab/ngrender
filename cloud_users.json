@@ -1,7 +1,7 @@
 {
   "version": 1,
   "app": "NGrender",
-  "updated_at": "2026-11-28T15:22:44.582894",
+  "updated_at": "2026-11-28T15:22:46.162695",
   "users": [
     {
       "id": "admin_master",
@@ -26,7 +26,7 @@
       "status": "active",
       "tier": "unlimit",
       "expires_at": "2026-12-28T15:22:44.582894",
-      "device_id": null,
+      "device_id": "3F0858157F9E9DEA",
       "note": "Khách hàng VIP test",
       "created_at": "2026-11-28T15:22:44.582894",
       "last_login": ""
