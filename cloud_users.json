@@ -1,7 +1,7 @@
 {
   "version": 1,
   "app": "NGrender",
-  "updated_at": "2026-12-02T00:29:56.995457",
+  "updated_at": "2026-12-02T00:30:12.147774",
   "users": [
     {
       "id": "admin_master",
@@ -115,8 +115,8 @@
       "phone": "0888888888",
       "role": "member",
       "status": "active",
-      "tier": "expired",
-      "expires_at": "2000-01-01T00:00:00",
+      "tier": "unlimit",
+      "expires_at": "2099-12-31T23:59:59",
       "device_id": null,
       "note": "Đăng ký từ website nnrender.ap.vn",
       "is_gift": false,
