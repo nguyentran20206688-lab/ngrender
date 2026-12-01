@@ -1,7 +1,7 @@
 {
   "version": 1,
   "app": "NGrender",
-  "updated_at": "2026-12-02T00:19:11.400081",
+  "updated_at": "2026-12-02T00:20:06.659178",
   "users": [
     {
       "id": "admin_master",
@@ -51,7 +51,7 @@
       "password_hash": "e17023c2$c51a56b9e31e8c32c33aa301695afa0b4fd7b29fef9e01f5c22c571c2f771d84",
       "phone": "0985476688",
       "role": "member",
-      "status": "locked",
+      "status": "active",
       "tier": "expired",
       "expires_at": "2000-01-01T00:00:00",
       "device_id": null,
@@ -107,7 +107,7 @@
       "password_hash": "fe882c62$0105bfa5e33f10f1e649e43e27392c580f6879d1857a2f824fd2226b96e27768",
       "phone": "0985476688",
       "role": "member",
-      "status": "active",
+      "status": "locked",
       "tier": "expired",
       "expires_at": "2000-01-01T00:00:00",
       "device_id": null,
