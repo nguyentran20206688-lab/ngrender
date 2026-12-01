@@ -1,7 +1,7 @@
 {
   "version": 1,
   "app": "NGrender",
-  "updated_at": "2026-12-02T00:37:33.699642",
+  "updated_at": "2026-12-02T00:37:35.475941",
   "users": [
     {
       "id": "admin_master",
@@ -46,21 +46,6 @@
       "note": "",
       "is_gift": true,
       "created_at": "2026-11-28T20:24:45.549899",
-      "last_login": ""
-    },
-    {
-      "id": "u_b5d26ea4",
-      "username": "nguyentran12",
-      "password_hash": "19bb7ba1$06c3bafded621ceea4eebb46f212a44facdf4d7a63c16bb738b17cfbda9695fd",
-      "phone": "0985476688",
-      "role": "member",
-      "status": "active",
-      "tier": "expired",
-      "expires_at": "2000-01-01T00:00:00",
-      "device_id": null,
-      "note": "Đăng ký từ website nnrender.ap.vn",
-      "is_gift": false,
-      "created_at": "2026-12-01T16:56:32.025Z",
       "last_login": ""
     },
     {
