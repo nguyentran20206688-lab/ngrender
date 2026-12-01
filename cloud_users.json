@@ -1,7 +1,7 @@
 {
   "version": 1,
   "app": "NGrender",
-  "updated_at": "2026-12-01T23:26:30.555294",
+  "updated_at": "2026-12-01T23:27:34.109979",
   "users": [
     {
       "id": "admin_master",
@@ -34,7 +34,7 @@
     {
       "id": "u_9a26c75069",
       "username": "nguyen2",
-      "password_hash": "f42d55fd$810f6aecc24e0a57f313ff3593b42f29adfa15fcaac40bbb2a53061ef825e4ac",
+      "password_hash": "422ace1e$aefb560a195fe7d6fb4ece0b22e069fd71c9dd8e2ebff275f8c0fbeb15a98da1",
       "phone": "",
       "role": "member",
       "status": "active",
