@@ -1,7 +1,7 @@
 {
   "version": 1,
   "app": "NGrender",
-  "updated_at": "2026-12-02T00:20:06.659178",
+  "updated_at": "2026-12-02T00:20:14.891227",
   "users": [
     {
       "id": "admin_master",
@@ -93,7 +93,7 @@
       "password_hash": "20d71d68$9e84f5c382fddfdf8b7f9abec877f254266baecafe5256e7175c5d78ba2beb0d",
       "phone": "0985476688",
       "role": "member",
-      "status": "active",
+      "status": "locked",
       "tier": "expired",
       "expires_at": "2000-01-01T00:00:00",
       "device_id": null,
