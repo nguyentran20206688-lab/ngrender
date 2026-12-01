@@ -1,7 +1,7 @@
 {
   "version": 1,
   "app": "NGrender",
-  "updated_at": "2026-12-01T15:44:33.321Z",
+  "updated_at": "2026-12-01T23:19:01.601070",
   "users": [
     {
       "id": "admin_master",
@@ -76,16 +76,14 @@
   ],
   "payment_config": {
     "bank_id": "MB",
-    "account_no": "0988888888",
-    "account_name": "NGUYEN TRAN",
+    "account_no": "0105111811111",
+    "account_name": "TRAN VAN NGUYEN",
     "contact_telegram": "@ngpage_support",
-    "contact_zalo": "0988888888",
+    "contact_zalo": "07.03.91.4567",
     "pricing": {
-      "1_month": 150000,
-      "3_month": 400000,
-      "6_month": 750000,
-      "1_year": 1200000,
-      "lifetime": 2500000
+      "1_month": 500000,
+      "1_year": 2500000,
+      "lifetime": 5000000
     }
   }
 }
