@@ -1,7 +1,7 @@
 {
   "version": 1,
   "app": "NGrender",
-  "updated_at": "2026-12-01T17:28:14.185Z",
+  "updated_at": "2026-12-02T00:29:06.027380",
   "users": [
     {
       "id": "admin_master",
@@ -14,6 +14,7 @@
       "expires_at": "2099-12-31T23:59:59",
       "device_id": null,
       "note": "Tài khoản Quản trị viên Master",
+      "is_gift": false,
       "created_at": "2026-11-28T15:16:39.141234",
       "last_login": ""
     },
@@ -28,6 +29,7 @@
       "expires_at": "2099-12-31T23:59:59",
       "device_id": null,
       "note": "nguyên pc 1",
+      "is_gift": false,
       "created_at": "2026-11-28T16:41:57.803179",
       "last_login": ""
     },
@@ -42,6 +44,7 @@
       "expires_at": "2099-12-31T23:59:59",
       "device_id": null,
       "note": "",
+      "is_gift": false,
       "created_at": "2026-11-28T20:24:45.549899",
       "last_login": ""
     },
@@ -56,6 +59,7 @@
       "expires_at": "2000-01-01T00:00:00",
       "device_id": null,
       "note": "Đăng ký từ website nnrender.ap.vn",
+      "is_gift": false,
       "created_at": "2026-12-01T15:13:04.310Z",
       "last_login": ""
     },
@@ -70,6 +74,7 @@
       "expires_at": "2027-12-01T23:59:28.503481",
       "device_id": null,
       "note": "Đăng ký từ website nnrender.ap.vn",
+      "is_gift": false,
       "created_at": "2026-12-01T15:44:33.321Z",
       "last_login": ""
     },
@@ -84,21 +89,8 @@
       "expires_at": "2000-01-01T00:00:00",
       "device_id": null,
       "note": "Đăng ký từ website nnrender.ap.vn",
+      "is_gift": false,
       "created_at": "2026-12-01T16:56:32.025Z",
-      "last_login": ""
-    },
-    {
-      "id": "u_f4f64bcc",
-      "username": "nguyen111",
-      "password_hash": "20d71d68$9e84f5c382fddfdf8b7f9abec877f254266baecafe5256e7175c5d78ba2beb0d",
-      "phone": "0985476688",
-      "role": "member",
-      "status": "locked",
-      "tier": "expired",
-      "expires_at": "2000-01-01T00:00:00",
-      "device_id": null,
-      "note": "Đăng ký từ website nnrender.ap.vn",
-      "created_at": "2026-12-01T17:05:24.005Z",
       "last_login": ""
     },
     {
@@ -112,6 +104,7 @@
       "expires_at": "2000-01-01T00:00:00",
       "device_id": null,
       "note": "Đăng ký từ website nnrender.ap.vn",
+      "is_gift": false,
       "created_at": "2026-12-01T17:21:39.482Z",
       "last_login": ""
     },
@@ -126,6 +119,7 @@
       "expires_at": "2000-01-01T00:00:00",
       "device_id": null,
       "note": "Đăng ký từ website nnrender.ap.vn",
+      "is_gift": false,
       "created_at": "2026-12-01T17:28:14.185Z",
       "last_login": ""
     }
