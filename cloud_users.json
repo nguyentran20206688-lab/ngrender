@@ -1,7 +1,7 @@
 {
   "version": 1,
   "app": "NGrender",
-  "updated_at": "2026-12-04T09:27:13.613Z",
+  "updated_at": "2026-12-04T15:15:38.885Z",
   "users": [
     {
       "id": "admin_master",
@@ -189,6 +189,23 @@
       "note": "🎁 Tự động tặng dùng thử 24h miễn phí",
       "created_at": "2026-12-03T04:11:46.065Z",
       "last_login": "2026-12-03T04:11:49.223Z"
+    },
+    {
+      "id": "u_d79b3e11",
+      "username": "loc123",
+      "password_hash": "37a93fec$a9c6741bcae300922cce1e8d07c80868878498acd4502950d0f26293aef9c94d",
+      "phone": "0985555555555",
+      "role": "member",
+      "status": "active",
+      "tier": "expired",
+      "is_gift": false,
+      "expires_at": "2000-01-01T00:00:00Z",
+      "device_id": "51EEB2ABCBB99208",
+      "registered_device_id": "51EEB2ABCBB99208",
+      "active_session": null,
+      "note": "Đăng ký mới (máy đã từng dùng thử 24h — cần mua gói)",
+      "created_at": "2026-12-04T15:15:38.885Z",
+      "last_login": ""
     }
   ],
   "payment_config": {
