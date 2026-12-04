@@ -1,7 +1,7 @@
 {
   "version": 1,
   "app": "NGrender",
-  "updated_at": "2026-12-04T15:15:41.938Z",
+  "updated_at": "2026-12-04T22:16:04.796039",
   "users": [
     {
       "id": "admin_master",
@@ -104,6 +104,7 @@
       "expires_at": "2000-01-01T00:00:00",
       "device_id": null,
       "note": "Đăng ký từ website nnrender.ap.vn",
+      "is_gift": false,
       "created_at": "2026-12-02T04:35:47.576Z",
       "last_login": ""
     },
@@ -115,10 +116,10 @@
       "role": "member",
       "status": "active",
       "tier": "unlimit",
-      "is_gift": true,
       "expires_at": "2027-01-03T09:27:13",
       "device_id": "EF8738E9F1B77A27",
       "note": "SePay auto-unlock 500000d (2026-12-04)",
+      "is_gift": true,
       "created_at": "2026-12-02T04:47:20.472Z",
       "last_login": ""
     },
@@ -130,12 +131,10 @@
       "role": "member",
       "status": "active",
       "tier": "trial",
-      "is_gift": true,
       "expires_at": "2026-12-03T06:11:00.157Z",
       "device_id": null,
-      "registered_device_id": null,
-      "active_session": null,
       "note": "🎁 Tự động tặng dùng thử 24h miễn phí",
+      "is_gift": true,
       "created_at": "2026-12-02T06:11:00.157Z",
       "last_login": ""
     },
@@ -147,12 +146,10 @@
       "role": "member",
       "status": "active",
       "tier": "trial",
-      "is_gift": true,
       "expires_at": "2026-12-03T06:11:22.081Z",
       "device_id": null,
-      "registered_device_id": null,
-      "active_session": null,
       "note": "🎁 Tự động tặng dùng thử 24h miễn phí",
+      "is_gift": true,
       "created_at": "2026-12-02T06:11:22.081Z",
       "last_login": ""
     },
@@ -164,14 +161,12 @@
       "role": "member",
       "status": "active",
       "tier": "trial",
-      "is_gift": true,
       "expires_at": "2026-12-03T14:09:54.476Z",
       "device_id": "51EEB2ABCBB99208",
-      "registered_device_id": "51EEB2ABCBB99208",
-      "active_session": "eecfa18de590441094a0a6059142831f",
       "note": "🎁 Tự động tặng dùng thử 24h miễn phí",
+      "is_gift": true,
       "created_at": "2026-12-02T14:09:54.476Z",
-      "last_login": "2026-12-03T14:38:07.365Z"
+      "last_login": "2026-12-02T14:09:57.476Z"
     },
     {
       "id": "u_3971dce5",
@@ -181,12 +176,10 @@
       "role": "member",
       "status": "active",
       "tier": "trial",
-      "is_gift": true,
       "expires_at": "2026-12-04T04:11:46.065Z",
       "device_id": "5953D1E4367EAA62",
-      "registered_device_id": "5953D1E4367EAA62",
-      "active_session": "7a34bfb71a5f4702a7d23fe4370bebbf",
       "note": "🎁 Tự động tặng dùng thử 24h miễn phí",
+      "is_gift": true,
       "created_at": "2026-12-03T04:11:46.065Z",
       "last_login": "2026-12-03T04:11:49.223Z"
     },
@@ -197,13 +190,11 @@
       "phone": "0985555555555",
       "role": "member",
       "status": "active",
-      "tier": "expired",
-      "is_gift": false,
-      "expires_at": "2000-01-01T00:00:00Z",
+      "tier": "unlimit",
+      "expires_at": "2099-12-31T23:59:59",
       "device_id": "51EEB2ABCBB99208",
-      "registered_device_id": "51EEB2ABCBB99208",
-      "active_session": "9d72ee2b12344b2c969e4db8cea82ee8",
       "note": "Đăng ký mới (máy đã từng dùng thử 24h — cần mua gói)",
+      "is_gift": false,
       "created_at": "2026-12-04T15:15:38.885Z",
       "last_login": "2026-12-04T15:15:41.938Z"
     }
