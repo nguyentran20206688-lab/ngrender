@@ -1,7 +1,7 @@
 {
   "version": 1,
   "app": "NGrender",
-  "updated_at": "2026-12-06T18:16:00.703506",
+  "updated_at": "2026-12-06T18:16:03.919246",
   "users": [
     {
       "id": "admin_master",
@@ -16,21 +16,6 @@
       "note": "Tài khoản Quản trị viên Master",
       "is_gift": false,
       "created_at": "2026-11-28T15:16:39.141234",
-      "last_login": ""
-    },
-    {
-      "id": "u_9a26c75069",
-      "username": "nguyen2",
-      "password_hash": "422ace1e$aefb560a195fe7d6fb4ece0b22e069fd71c9dd8e2ebff275f8c0fbeb15a98da1",
-      "phone": "",
-      "role": "member",
-      "status": "active",
-      "tier": "unlimit",
-      "expires_at": "2099-12-31T23:59:59",
-      "device_id": null,
-      "note": "",
-      "is_gift": true,
-      "created_at": "2026-11-28T20:24:45.549899",
       "last_login": ""
     },
     {
