@@ -1,7 +1,7 @@
 {
   "version": 1,
   "app": "NGrender",
-  "updated_at": "2026-12-06T18:15:50.552055",
+  "updated_at": "2026-12-06T18:15:52.839206",
   "users": [
     {
       "id": "admin_master",
@@ -49,21 +49,6 @@
       "last_login": ""
     },
     {
-      "id": "u_42f7c873",
-      "username": "nguyen55",
-      "password_hash": "5476fcae$d9330529a5c956a060bd7877c1ef9fa6c5b702f02f793fae0db88eb2a7110f8f",
-      "phone": "0985445566",
-      "role": "member",
-      "status": "active",
-      "tier": "unlimit",
-      "expires_at": "2027-01-01T09:30:30.699005",
-      "device_id": null,
-      "note": "Đăng ký từ website nnrender.ap.vn",
-      "is_gift": true,
-      "created_at": "2026-12-02T02:30:21.706Z",
-      "last_login": ""
-    },
-    {
       "id": "u_d79b3e11",
       "username": "loc123",
       "password_hash": "37a93fec$a9c6741bcae300922cce1e8d07c80868878498acd4502950d0f26293aef9c94d",
@@ -77,6 +62,21 @@
       "is_gift": false,
       "created_at": "2026-12-04T15:15:38.885Z",
       "last_login": "2026-12-04T15:15:41.938Z"
+    },
+    {
+      "id": "u_0dbffed9",
+      "username": "nguyen",
+      "password_hash": "56efd5eb$84a2e78cfce7d840a9d6743453e2cd236ae51fbdf6f01873a5daa8313edcd2b8",
+      "phone": "323",
+      "role": "member",
+      "status": "active",
+      "tier": "unlimit",
+      "expires_at": "2027-01-03T09:27:13",
+      "device_id": "EF8738E9F1B77A27",
+      "note": "SePay auto-unlock 500000d (2026-12-04)",
+      "is_gift": true,
+      "created_at": "2026-12-02T04:47:20.472Z",
+      "last_login": ""
     }
   ],
   "payment_config": {
