@@ -1,7 +1,7 @@
 {
   "version": 1,
   "app": "NGrender",
-  "updated_at": "2026-12-06T18:14:25.736200",
+  "updated_at": "2026-12-06T18:14:28.350938",
   "users": [
     {
       "id": "admin_master",
@@ -124,21 +124,6 @@
       "last_login": ""
     },
     {
-      "id": "u_142f2745",
-      "username": "nguyen42",
-      "password_hash": "c7a882d1$471ea1048b2ba21d45fe27d2e3286de9f2332e8ea3f8cc493cfb04b8475073ca",
-      "phone": "0985476688",
-      "role": "member",
-      "status": "active",
-      "tier": "trial",
-      "expires_at": "2026-12-03T06:11:22.081Z",
-      "device_id": null,
-      "note": "🎁 Tự động tặng dùng thử 24h miễn phí",
-      "is_gift": true,
-      "created_at": "2026-12-02T06:11:22.081Z",
-      "last_login": ""
-    },
-    {
       "id": "u_5385ad05",
       "username": "loc123123",
       "password_hash": "9ad89853$7cc10116606b67a3454b55d1bdf06a884745e1b128db0171e5ba39dc522c8f00",
@@ -182,6 +167,21 @@
       "is_gift": false,
       "created_at": "2026-12-04T15:15:38.885Z",
       "last_login": "2026-12-04T15:15:41.938Z"
+    },
+    {
+      "id": "u_0e270693",
+      "username": "nguyen00",
+      "password_hash": "7cca8bf5$945c68811d9abe962f9fee5f381bff12c0d6c742e845cd67d17ee856a7e3ff3d",
+      "phone": "0985476688",
+      "role": "member",
+      "status": "active",
+      "tier": "trial",
+      "expires_at": "2026-12-03T06:11:00.157Z",
+      "device_id": null,
+      "note": "🎁 Tự động tặng dùng thử 24h miễn phí",
+      "is_gift": true,
+      "created_at": "2026-12-02T06:11:00.157Z",
+      "last_login": ""
     }
   ],
   "payment_config": {
