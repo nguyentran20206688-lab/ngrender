@@ -1,7 +1,7 @@
 {
   "version": 1,
   "app": "NGrender",
-  "updated_at": "2026-12-04T22:16:04.796039",
+  "updated_at": "2026-12-06T18:14:25.736200",
   "users": [
     {
       "id": "admin_master",
@@ -121,21 +121,6 @@
       "note": "SePay auto-unlock 500000d (2026-12-04)",
       "is_gift": true,
       "created_at": "2026-12-02T04:47:20.472Z",
-      "last_login": ""
-    },
-    {
-      "id": "u_0e270693",
-      "username": "nguyen00",
-      "password_hash": "7cca8bf5$945c68811d9abe962f9fee5f381bff12c0d6c742e845cd67d17ee856a7e3ff3d",
-      "phone": "0985476688",
-      "role": "member",
-      "status": "active",
-      "tier": "trial",
-      "expires_at": "2026-12-03T06:11:00.157Z",
-      "device_id": null,
-      "note": "🎁 Tự động tặng dùng thử 24h miễn phí",
-      "is_gift": true,
-      "created_at": "2026-12-02T06:11:00.157Z",
       "last_login": ""
     },
     {
