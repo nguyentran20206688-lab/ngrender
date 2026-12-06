@@ -1,7 +1,7 @@
 {
   "version": 1,
   "app": "NGrender",
-  "updated_at": "2026-12-06T18:15:52.839206",
+  "updated_at": "2026-12-06T18:15:55.455389",
   "users": [
     {
       "id": "admin_master",
@@ -62,21 +62,6 @@
       "is_gift": false,
       "created_at": "2026-12-04T15:15:38.885Z",
       "last_login": "2026-12-04T15:15:41.938Z"
-    },
-    {
-      "id": "u_0dbffed9",
-      "username": "nguyen",
-      "password_hash": "56efd5eb$84a2e78cfce7d840a9d6743453e2cd236ae51fbdf6f01873a5daa8313edcd2b8",
-      "phone": "323",
-      "role": "member",
-      "status": "active",
-      "tier": "unlimit",
-      "expires_at": "2027-01-03T09:27:13",
-      "device_id": "EF8738E9F1B77A27",
-      "note": "SePay auto-unlock 500000d (2026-12-04)",
-      "is_gift": true,
-      "created_at": "2026-12-02T04:47:20.472Z",
-      "last_login": ""
     }
   ],
   "payment_config": {
