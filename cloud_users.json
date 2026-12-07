@@ -1,7 +1,7 @@
 {
   "version": 1,
   "app": "NGrender",
-  "updated_at": "2026-12-06T18:16:03.919246",
+  "updated_at": "2026-12-07T04:33:43.597Z",
   "users": [
     {
       "id": "admin_master",
@@ -32,6 +32,23 @@
       "is_gift": false,
       "created_at": "2026-12-04T15:15:38.885Z",
       "last_login": "2026-12-04T15:15:41.938Z"
+    },
+    {
+      "id": "u_a44c4e47",
+      "username": "fxmediavietnamgmailcom",
+      "password_hash": "0a738665$02e63cc6d38ffd5519c55913c349c6575968016a48ddc7bc108f53a6df38314f",
+      "phone": "0359129967",
+      "role": "member",
+      "status": "active",
+      "tier": "trial",
+      "is_gift": true,
+      "expires_at": "2026-12-08T04:33:43.597Z",
+      "device_id": null,
+      "registered_device_id": null,
+      "active_session": null,
+      "note": "🎁 Tự động tặng dùng thử 24h miễn phí",
+      "created_at": "2026-12-07T04:33:43.597Z",
+      "last_login": ""
     }
   ],
   "payment_config": {
