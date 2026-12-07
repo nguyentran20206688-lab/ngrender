@@ -1,7 +1,7 @@
 {
   "version": 1,
   "app": "NGrender",
-  "updated_at": "2026-12-07T04:33:43.597Z",
+  "updated_at": "2026-12-07T12:21:26.140498",
   "users": [
     {
       "id": "admin_master",
@@ -29,7 +29,7 @@
       "expires_at": "2099-12-31T23:59:59",
       "device_id": "51EEB2ABCBB99208",
       "note": "Đăng ký mới (máy đã từng dùng thử 24h — cần mua gói)",
-      "is_gift": false,
+      "is_gift": true,
       "created_at": "2026-12-04T15:15:38.885Z",
       "last_login": "2026-12-04T15:15:41.938Z"
     },
@@ -41,12 +41,10 @@
       "role": "member",
       "status": "active",
       "tier": "trial",
-      "is_gift": true,
       "expires_at": "2026-12-08T04:33:43.597Z",
       "device_id": null,
-      "registered_device_id": null,
-      "active_session": null,
       "note": "🎁 Tự động tặng dùng thử 24h miễn phí",
+      "is_gift": true,
       "created_at": "2026-12-07T04:33:43.597Z",
       "last_login": ""
     }
