@@ -1,7 +1,7 @@
 {
   "version": 1,
   "app": "NGrender",
-  "updated_at": "2026-12-07T12:21:26.140498",
+  "updated_at": "2026-12-08T10:36:11.266Z",
   "users": [
     {
       "id": "admin_master",
@@ -46,6 +46,23 @@
       "note": "🎁 Tự động tặng dùng thử 24h miễn phí",
       "is_gift": true,
       "created_at": "2026-12-07T04:33:43.597Z",
+      "last_login": ""
+    },
+    {
+      "id": "u_cf0a9f1e",
+      "username": "thanhve77",
+      "password_hash": "9e33ee16$f93db1c8164512ee6e051178afbecd9faaaa56339584a0a076ddf6322f88405b",
+      "phone": "0384549998",
+      "role": "member",
+      "status": "active",
+      "tier": "trial",
+      "is_gift": true,
+      "expires_at": "2026-12-09T10:36:11.266Z",
+      "device_id": "D228A08BD5DB2E17",
+      "registered_device_id": "D228A08BD5DB2E17",
+      "active_session": null,
+      "note": "🎁 Tự động tặng dùng thử 24h miễn phí",
+      "created_at": "2026-12-08T10:36:11.266Z",
       "last_login": ""
     }
   ],
