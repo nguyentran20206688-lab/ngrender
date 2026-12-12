@@ -1,7 +1,7 @@
 {
   "version": 1,
   "app": "NGrender",
-  "updated_at": "2026-12-10T04:04:20.090Z",
+  "updated_at": "2026-12-12T13:56:25.681077",
   "users": [
     {
       "id": "admin_master",
@@ -31,8 +31,7 @@
       "note": "Đăng ký mới (máy đã từng dùng thử 24h — cần mua gói)",
       "is_gift": true,
       "created_at": "2026-12-04T15:15:38.885Z",
-      "last_login": "2026-12-10T04:04:20.090Z",
-      "active_session": "1193fbf8e40b4b2bb844b71e1f8a69bd"
+      "last_login": "2026-12-04T15:15:41.938Z"
     },
     {
       "id": "u_a44c4e47",
@@ -57,14 +56,27 @@
       "role": "member",
       "status": "active",
       "tier": "trial",
-      "is_gift": true,
       "expires_at": "2026-12-09T10:36:11.266Z",
       "device_id": "D228A08BD5DB2E17",
-      "registered_device_id": "D228A08BD5DB2E17",
-      "active_session": "9a7809444fa947f4ab05dcbd62f63c2f",
       "note": "🎁 Tự động tặng dùng thử 24h miễn phí",
+      "is_gift": true,
       "created_at": "2026-12-08T10:36:11.266Z",
       "last_login": "2026-12-08T10:36:15.269Z"
+    },
+    {
+      "id": "u_7f342894b9",
+      "username": "hau123",
+      "password_hash": "cc5082eb$8b86f3c09aff7390bf8a6e25ea656c2f314613b7fa8d66eb45516f332d4dfe4e",
+      "phone": "",
+      "role": "member",
+      "status": "active",
+      "tier": "unlimit",
+      "expires_at": "2099-12-31T23:59:59",
+      "device_id": null,
+      "note": "",
+      "is_gift": false,
+      "created_at": "2026-12-12T13:56:25.679678",
+      "last_login": ""
     }
   ],
   "payment_config": {
