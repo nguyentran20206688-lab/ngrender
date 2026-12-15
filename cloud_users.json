@@ -1,7 +1,7 @@
 {
   "version": 1,
   "app": "NGrender",
-  "updated_at": "2026-12-12T13:56:35.689223",
+  "updated_at": "2026-12-15T15:32:37.628Z",
   "users": [
     {
       "id": "admin_master",
@@ -31,7 +31,8 @@
       "note": "Đăng ký mới (máy đã từng dùng thử 24h — cần mua gói)",
       "is_gift": true,
       "created_at": "2026-12-04T15:15:38.885Z",
-      "last_login": "2026-12-04T15:15:41.938Z"
+      "last_login": "2026-12-15T15:32:37.628Z",
+      "active_session": "0dc71862444c413e921a7643e3949c12"
     },
     {
       "id": "u_a44c4e47",
