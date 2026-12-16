@@ -1,7 +1,7 @@
 {
   "version": 1,
   "app": "NGrender",
-  "updated_at": "2026-12-16T15:11:28.397Z",
+  "updated_at": "2026-12-16T15:11:31.624Z",
   "users": [
     {
       "id": "admin_master",
@@ -91,10 +91,10 @@
       "expires_at": "2026-12-17T15:11:28.397Z",
       "device_id": "C439E87679FB4132",
       "registered_device_id": "C439E87679FB4132",
-      "active_session": null,
+      "active_session": "0bd1f3644a8e46838521eec60fd91138",
       "note": "🎁 Tự động tặng dùng thử 24h miễn phí",
       "created_at": "2026-12-16T15:11:28.397Z",
-      "last_login": ""
+      "last_login": "2026-12-16T15:11:31.624Z"
     }
   ],
   "payment_config": {
