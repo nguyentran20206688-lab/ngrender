@@ -1,7 +1,7 @@
 {
   "version": 1,
   "app": "NGrender",
-  "updated_at": "2026-12-16T15:11:31.624Z",
+  "updated_at": "2026-12-16T22:30:02.706739",
   "users": [
     {
       "id": "admin_master",
@@ -31,8 +31,7 @@
       "note": "Đăng ký mới (máy đã từng dùng thử 24h — cần mua gói)",
       "is_gift": true,
       "created_at": "2026-12-04T15:15:38.885Z",
-      "last_login": "2026-12-15T15:32:37.628Z",
-      "active_session": "0dc71862444c413e921a7643e3949c12"
+      "last_login": "2026-12-04T15:15:41.938Z"
     },
     {
       "id": "u_a44c4e47",
@@ -86,13 +85,11 @@
       "phone": "0374717212",
       "role": "member",
       "status": "active",
-      "tier": "trial",
-      "is_gift": true,
-      "expires_at": "2026-12-17T15:11:28.397Z",
+      "tier": "unlimit",
+      "expires_at": "2099-12-31T23:59:59",
       "device_id": "C439E87679FB4132",
-      "registered_device_id": "C439E87679FB4132",
-      "active_session": "0bd1f3644a8e46838521eec60fd91138",
-      "note": "🎁 Tự động tặng dùng thử 24h miễn phí",
+      "note": "Đã nâng cấp gói Vĩnh Viễn",
+      "is_gift": false,
       "created_at": "2026-12-16T15:11:28.397Z",
       "last_login": "2026-12-16T15:11:31.624Z"
     }
